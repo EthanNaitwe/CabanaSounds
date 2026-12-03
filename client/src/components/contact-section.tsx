@@ -90,31 +90,41 @@ export default function ContactSection() {
               </h4>
               <div className="flex space-x-4">
                 <a
-                  href="#"
+                  href="https://www.instagram.com/one_tym_avenue"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="bg-deep-black hover:bg-gold-accent text-white hover:text-deep-black p-3 rounded-full transition-all duration-300"
                 >
                   <FaInstagram className="w-5 h-5" />
                 </a>
                 <a
-                  href="#"
+                  href="https://tr.ee/vjmkaK9rGp"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="bg-deep-black hover:bg-gold-accent text-white hover:text-deep-black p-3 rounded-full transition-all duration-300"
                 >
                   <FaSpotify className="w-5 h-5" />
                 </a>
                 <a
-                  href="#"
+                  href="https://www.youtube.com/@WyclefCabana"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="bg-deep-black hover:bg-gold-accent text-white hover:text-deep-black p-3 rounded-full transition-all duration-300"
                 >
                   <FaYoutube className="w-5 h-5" />
                 </a>
                 <a
-                  href="#"
+                  href="https://music.apple.com/profile/wyclefcabana"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="bg-deep-black hover:bg-gold-accent text-white hover:text-deep-black p-3 rounded-full transition-all duration-300"
                 >
                   <FaApple className="w-5 h-5" />
                 </a>
                 <a
-                  href="#"
+                  href="https://x.com/wyclef_cabana"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="bg-deep-black hover:bg-gold-accent text-white hover:text-deep-black p-3 rounded-full transition-all duration-300"
                 >
                   <FaTwitter className="w-5 h-5" />
